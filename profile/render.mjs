@@ -613,11 +613,55 @@ async function renderHeaderCard(config, portraitGrid, mode, palette) {
       22%, 88% { opacity: 1; }
       95%, 100% { opacity: 0; }
     }
+    .pulse-dot { animation: pulseDot 2.4s ease-in-out infinite; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .term-cursor { animation: blinkCur 1.1s steps(1, end) infinite; }
+    @keyframes blinkCur {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .eq0 { animation: eqPulse 2.8s ease-in-out infinite 0s; }
+    .eq1 { animation: eqPulse 2.8s ease-in-out infinite 0.25s; }
+    .eq2 { animation: eqPulse 2.8s ease-in-out infinite 0.5s; }
+    .eq3 { animation: eqPulse 2.8s ease-in-out infinite 0.75s; }
+    @keyframes eqPulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
     ${bucketCss.join('\n')}
   `;
 
-  const roleY = areaY + gridRows * gCell + 38;
-  const locY = roleY + 34;
+  const roleY = areaY + gridRows * gCell + 34;
+  const locY = roleY + 30;
+  const statusText = config.status || 'Open to collaborate';
+  const taglineText = config.tagline || 'Building Beyond Boundaries';
+  const handleText = `@${config.username}`;
+  const pillsY = locY + 26;
+  const divY = pillsY + 42;
+  const termY = divY + 28;
+
+  const badge1W = Math.round(statusText.length * 6.8 + 38);
+  const badge2W = Math.round(handleText.length * 6.8 + 26);
+  const badge3W = Math.round(taglineText.length * 6.45 + 28);
+  const badge1X = nameStartX;
+  const badge2X = badge1X + badge1W + 10;
+  const badge3X = badge2X + badge2W + 10;
+
+  // Mini animated contribution-square activity strip on the bottom-right
+  const eqSquares = [];
+  const eqBaseX = areaX + areaW - 14 * 12;
+  const eqShades = [1, 2, 3, 4, 2, 3, 1, 4, 3, 2, 4, 2, 3, 1];
+  for (let i = 0; i < 14; i++) {
+    eqSquares.push(
+      `<rect class="eq${i % 4}" x="${(eqBaseX + i * 12).toFixed(1)}" y="${(termY - 10).toFixed(1)}" width="8.5" height="8.5" rx="2" fill="${palette.squares[eqShades[i]]}"/>`,
+    );
+  }
+
+  const promptLine = `> whoami: ${config.headerName.toLowerCase()} · ship fast, learn faster`;
+  const cursorX = nameStartX + promptLine.length * 6.55 + 6;
 
   const body = `
     <defs>
@@ -639,6 +683,24 @@ async function renderHeaderCard(config, portraitGrid, mode, palette) {
       <text x="${nameStartX.toFixed(1)}" y="${roleY.toFixed(1)}" class="mono" font-size="18.5" font-weight="700" fill="${palette.text}">${escXml(config.role)}</text>
       <rect x="${nameStartX.toFixed(1)}" y="${(locY - 10).toFixed(1)}" width="10" height="10" rx="2" fill="${palette.squares[3]}"/>
       <text x="${(nameStartX + 20).toFixed(1)}" y="${locY.toFixed(1)}" class="mono" font-size="15.5" font-weight="400" fill="${palette.secondary}">${escXml(config.location)}</text>
+
+      <g>
+        <rect x="${badge1X.toFixed(1)}" y="${pillsY.toFixed(1)}" width="${badge1W}" height="28" rx="14" fill="${palette.squares[0]}" stroke="${palette.border}" stroke-width="1"/>
+        <circle class="pulse-dot" cx="${(badge1X + 15).toFixed(1)}" cy="${(pillsY + 14).toFixed(1)}" r="4" fill="${palette.squares[3]}"/>
+        <text x="${(badge1X + 27).toFixed(1)}" y="${(pillsY + 18.5).toFixed(1)}" class="mono" font-size="12" font-weight="700" fill="${palette.text}">${escXml(statusText)}</text>
+
+        <rect x="${badge2X.toFixed(1)}" y="${pillsY.toFixed(1)}" width="${badge2W}" height="28" rx="14" fill="${palette.squares[0]}" stroke="${palette.border}" stroke-width="1"/>
+        <text x="${(badge2X + badge2W / 2).toFixed(1)}" y="${(pillsY + 18.5).toFixed(1)}" text-anchor="middle" class="mono" font-size="12" font-weight="400" fill="${palette.secondary}">${escXml(handleText)}</text>
+
+        <rect x="${badge3X.toFixed(1)}" y="${pillsY.toFixed(1)}" width="${Math.min(badge3W, areaX + areaW - badge3X).toFixed(1)}" height="28" rx="14" fill="${palette.squares[0]}" stroke="${palette.border}" stroke-width="1"/>
+        <text x="${(badge3X + 14).toFixed(1)}" y="${(pillsY + 18.5).toFixed(1)}" class="mono" font-size="11.5" font-weight="400" fill="${palette.secondary}">${escXml(taglineText)}</text>
+      </g>
+
+      <line x1="${nameStartX.toFixed(1)}" y1="${divY.toFixed(1)}" x2="${(areaX + areaW).toFixed(1)}" y2="${divY.toFixed(1)}" stroke="${palette.border}" stroke-width="1"/>
+
+      <text x="${nameStartX.toFixed(1)}" y="${termY.toFixed(1)}" class="mono" font-size="12.5" font-weight="400" fill="${palette.secondary}">${escXml(promptLine)}</text>
+      <rect class="term-cursor" x="${cursorX.toFixed(1)}" y="${(termY - 10).toFixed(1)}" width="7.5" height="12" rx="1" fill="${palette.squares[3]}"/>
+      <g>${eqSquares.join('')}</g>
     </g>
   `;
 
@@ -650,7 +712,7 @@ async function renderHeaderCard(config, portraitGrid, mode, palette) {
     palette,
     styles,
     body,
-    usedText: `${config.role}${config.location}${config.headerName}`,
+    usedText: `${config.role}${config.location}${config.headerName}${statusText}${taglineText}${handleText}${promptLine}`,
   });
 }
 
