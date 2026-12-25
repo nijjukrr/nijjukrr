@@ -51,7 +51,7 @@
   <a href="https://github.com/nijjukrr"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-0-light.svg"><img alt="GitHub: @nijjukrr" src="./profile/cards/link-0-dark.svg" width="23%"></picture></a>
   <a href="https://www.linkedin.com/in/nishanth-kr-6105a2380/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-1-light.svg"><img alt="LinkedIn: in/nishanth-kr" src="./profile/cards/link-1-dark.svg" width="23%"></picture></a>
   <a href="mailto:nijjukrr@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-2-light.svg"><img alt="Email: nijjukrr@gmail.com" src="./profile/cards/link-2-dark.svg" width="23%"></picture></a>
-  <a href="https://buymeacoffee.com/nijjukrr"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-3-light.svg"><img alt="Buy Me a Coffee: @nijjukrr" src="./profile/cards/link-3-dark.svg" width="23%"></picture></a>
+  <a href="https://nishanth-k-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-3-light.svg"><img alt="Portfolio: nishanth-k.vercel" src="./profile/cards/link-3-dark.svg" width="23%"></picture></a>
 </p>
 
 <p align="center">

@@ -187,6 +187,13 @@ const FALLBACK_ICONS = {
       `<rect x="2.5" y="4.5" width="19" height="15" rx="2.5" fill="none" stroke="${stroke}" stroke-width="1.8"/>` +
       `<path d="M3.5 6l8.5 6.5L20.5 6" fill="none" stroke="${stroke}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>`,
   },
+  globe: {
+    color: '#E1141A',
+    svg: (stroke) =>
+      `<circle cx="12" cy="12" r="9.5" fill="none" stroke="${stroke}" stroke-width="1.8"/>` +
+      `<ellipse cx="12" cy="12" rx="4.2" ry="9.5" fill="none" stroke="${stroke}" stroke-width="1.6"/>` +
+      `<line x1="2.8" y1="12" x2="21.2" y2="12" stroke="${stroke}" stroke-width="1.6"/>`,
+  },
   default: {
     color: '#E1141A',
     svg: (stroke) =>

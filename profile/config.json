@@ -152,10 +152,10 @@
       "icon": "mail"
     },
     {
-      "label": "Buy Me a Coffee",
-      "handle": "@nijjukrr",
-      "url": "https://buymeacoffee.com/nijjukrr",
-      "icon": "buymeacoffee"
+      "label": "Portfolio",
+      "handle": "nishanth-k.vercel",
+      "url": "https://nishanth-k-portfolio.vercel.app",
+      "icon": "globe"
     }
   ]
 }
