@@ -1,0 +1,125 @@
+{
+  "username": "nijjukrr",
+  "headerName": "NISHANTH",
+  "role": "Full Stack Developer · Software Engineer · Backend Dev",
+  "location": "India",
+  "photo": "profile/photo.jpg",
+  "photoCrop": {
+    "top": 0.06,
+    "left": 0.2,
+    "width": 0.6,
+    "height": 0.68
+  },
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "about": [
+    {
+      "message": "building scalable microservices with FastAPI, Docker & K8s",
+      "date": "today"
+    },
+    {
+      "message": "learning LLM fine-tuning, RAG pipelines & system design",
+      "date": "this week"
+    },
+    {
+      "message": "shipping AI-powered full stack & backend open source apps",
+      "date": "last week"
+    },
+    {
+      "message": "init: Nishanth KR — Full Stack & Backend Developer, India",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "Django", "icon": "django" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "React", "icon": "react" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Vercel", "icon": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "-AI-Gym-Fitness-Assistant",
+      "url": "https://github.com/nijjukrr/-AI-Gym-Fitness-Assistant",
+      "description": "AI-powered gym and fitness assistant built with modern JavaScript.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["ai", "fitness", "javascript"]
+    },
+    {
+      "name": "COURSERA-2.0",
+      "url": "https://github.com/nijjukrr/COURSERA-2.0",
+      "description": "Online learning platform web interface inspired by Coursera.",
+      "language": "HTML",
+      "languageColor": "#E34C26",
+      "tags": ["frontend", "html", "edtech"]
+    },
+    {
+      "name": "HEALTH-SURVEY-SYSTEM",
+      "url": "https://github.com/nijjukrr/HEALTH-SURVEY-SYSTEM",
+      "description": "TypeScript health survey application for collecting structured responses.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["typescript", "health", "web"]
+    },
+    {
+      "name": "number-prediction",
+      "url": "https://github.com/nijjukrr/number-prediction",
+      "description": "Interactive number prediction web project with custom styling.",
+      "language": "CSS",
+      "languageColor": "#663399",
+      "tags": ["css", "ui", "interactive"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@nijjukrr",
+      "url": "https://github.com/nijjukrr",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/nishanth-kr",
+      "url": "https://www.linkedin.com/in/nishanth-kr-6105a2380/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "nijjukrr@gmail.com",
+      "url": "mailto:nijjukrr@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "label": "Buy Me a Coffee",
+      "handle": "@nijjukrr",
+      "url": "https://buymeacoffee.com/nijjukrr",
+      "icon": "buymeacoffee"
+    }
+  ]
+}
