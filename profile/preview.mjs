@@ -154,6 +154,15 @@ const html = `<!doctype html>
           <img src="\${src('project-2')}" alt="Project 3" />
           <img src="\${src('project-3')}" alt="Project 4" />
         </div>
+        <div class="row-2">
+          <img src="\${src('project-4')}" alt="Project 5" />
+          <img src="\${src('project-5')}" alt="Project 6" />
+        </div>
+        <img class="full" src="\${src('freelance-heading')}" alt="Freelance" />
+        <div class="row-2">
+          <img src="\${src('freelance-0')}" alt="Freelance 1" />
+          <img src="\${src('freelance-1')}" alt="Freelance 2" />
+        </div>
         <div class="row-4">
           <img src="\${src('link-0')}" alt="Link 1" />
           <img src="\${src('link-1')}" alt="Link 2" />

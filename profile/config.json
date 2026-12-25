@@ -66,12 +66,28 @@
   ],
   "projects": [
     {
-      "name": "-AI-Gym-Fitness-Assistant",
-      "url": "https://github.com/nijjukrr/-AI-Gym-Fitness-Assistant",
-      "description": "AI-powered gym and fitness assistant built with modern JavaScript.",
+      "name": "dept",
+      "url": "https://github.com/nijjukrr/dept",
+      "description": "Department portal web application built with modern JavaScript.",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
-      "tags": ["ai", "fitness", "javascript"]
+      "tags": ["web", "portal", "javascript"]
+    },
+    {
+      "name": "pseutient-simulator",
+      "url": "https://github.com/nijjukrr/pseutient-simulator",
+      "description": "Interactive simulator experience crafted with TypeScript.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["typescript", "simulation", "interactive"]
+    },
+    {
+      "name": "frontend-leetcode",
+      "url": "https://github.com/nijjukrr/frontend-leetcode",
+      "description": "Frontend coding practice and LeetCode problem solutions in JavaScript.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["frontend", "leetcode", "javascript"]
     },
     {
       "name": "COURSERA-2.0",
@@ -82,20 +98,38 @@
       "tags": ["frontend", "html", "edtech"]
     },
     {
-      "name": "HEALTH-SURVEY-SYSTEM",
-      "url": "https://github.com/nijjukrr/HEALTH-SURVEY-SYSTEM",
-      "description": "TypeScript health survey application for collecting structured responses.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "tags": ["typescript", "health", "web"]
+      "name": "SIET Inceptron",
+      "url": "https://github.com/nijjukrr?tab=repositories",
+      "description": "Web platform built for SIET Inceptron campus event and community.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["siet", "event", "web"]
     },
     {
-      "name": "number-prediction",
-      "url": "https://github.com/nijjukrr/number-prediction",
-      "description": "Interactive number prediction web project with custom styling.",
-      "language": "CSS",
-      "languageColor": "#663399",
-      "tags": ["css", "ui", "interactive"]
+      "name": "Surplus-Food-Redistribution",
+      "url": "https://github.com/nijjukrr/Surplus-Food-Redistribution",
+      "description": "Platform connecting surplus food donors with communities in need.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["social-impact", "web", "javascript"]
+    }
+  ],
+  "freelance": [
+    {
+      "name": "Tirupur Mobiles",
+      "url": "https://github.com/nijjukrr/MOBILE-WEBSITE",
+      "description": "Responsive mobile store website built for Tirupur Mobiles.",
+      "language": "HTML",
+      "languageColor": "#E34C26",
+      "tags": ["freelance", "storefront", "responsive"]
+    },
+    {
+      "name": "BOOK-TRIP",
+      "url": "https://github.com/nijjukrr/BOOK-TRIP",
+      "description": "Travel and trip booking web application developed with JavaScript.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["freelance", "travel", "booking"]
     }
   ],
   "links": [

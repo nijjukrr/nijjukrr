@@ -1203,23 +1203,24 @@ async function renderStreakCard(data, mode, palette) {
 // 7. Projects heading + 4 project cards (630 x 200 each)
 // ---------------------------------------------------------------------------
 
-async function renderProjectsHeading(mode, palette) {
+async function renderSectionHeading(title, subtitle, mode, palette) {
   const width = 1280;
   const height = 64;
+  const subX = 58 + title.length * 9.8;
   const body = `
     <rect x="28" y="27" width="10" height="10" rx="2" fill="${palette.squares[3]}"/>
-    <text x="48" y="37" class="mono" font-size="15.5" font-weight="700" fill="${palette.text}">projects</text>
-    <text x="136" y="37" class="mono" font-size="13" font-weight="400" fill="${palette.secondary}">ls ~/repos</text>
+    <text x="48" y="37" class="mono" font-size="15.5" font-weight="700" fill="${palette.text}">${escXml(title)}</text>
+    <text x="${subX}" y="37" class="mono" font-size="13" font-weight="400" fill="${palette.secondary}">${escXml(subtitle)}</text>
   `;
   return wrapSvg({
     width,
     height,
-    title: 'Projects heading',
+    title: `${title} heading`,
     mode,
     palette,
     styles: '',
     body,
-    usedText: 'projects ls ~/repos',
+    usedText: `${title} ${subtitle}`,
   });
 }
 
@@ -1408,15 +1409,39 @@ function pictureTag(name, alt, widthAttr) {
   );
 }
 
-function buildReadme(config) {
-  const projects = (config.projects || []).slice(0, 4);
-  const links = (config.links || []).slice(0, 4);
+function buildCardPairs(items, prefix) {
+  const blocks = [];
+  for (let i = 0; i < items.length; i += 2) {
+    const pair = [];
+    for (let j = i; j < Math.min(items.length, i + 2); j++) {
+      const p = items[j];
+      pair.push(
+        `  <a href="${escXml(p.url)}">${pictureTag(`${prefix}-${j}`, `${p.name} — ${p.description}`, '49%')}</a>`,
+      );
+    }
+    blocks.push(`<p align="center">\n${pair.join('\n')}\n</p>`);
+  }
+  return blocks.join('\n\n');
+}
 
-  const projectLink = (p, i) =>
-    `<a href="${escXml(p.url)}">${pictureTag(`project-${i}`, `${p.name} — ${p.description}`, '49%')}</a>`;
+function buildReadme(config) {
+  const projects = config.projects || [];
+  const freelance = config.freelance || [];
+  const links = (config.links || []).slice(0, 4);
 
   const linkBtn = (l, i) =>
     `<a href="${escXml(l.url)}">${pictureTag(`link-${i}`, `${l.label}: ${l.handle}`, '23%')}</a>`;
+
+  const freelanceSection =
+    freelance.length > 0
+      ? `
+
+<p align="center">
+  ${pictureTag('freelance-heading', 'Freelance', '100%')}
+</p>
+
+${buildCardPairs(freelance, 'freelance')}`
+      : '';
 
   return `<p align="center">
   ${pictureTag('header', `${config.headerName} — ${config.role}`, '100%')}
@@ -1443,15 +1468,7 @@ function buildReadme(config) {
   ${pictureTag('projects-heading', 'Projects', '100%')}
 </p>
 
-<p align="center">
-  ${projectLink(projects[0], 0)}
-  ${projectLink(projects[1], 1)}
-</p>
-
-<p align="center">
-  ${projectLink(projects[2], 2)}
-  ${projectLink(projects[3], 3)}
-</p>
+${buildCardPairs(projects, 'project')}${freelanceSection}
 
 <p align="center">
   ${links.map(linkBtn).join('\n  ')}
@@ -1495,13 +1512,21 @@ async function main() {
       ['stats', await renderStatsCard(data, mode, palette)],
       ['languages', await renderLanguagesCard(data, mode, palette)],
       ['streak', await renderStreakCard(data, mode, palette)],
-      ['projects-heading', await renderProjectsHeading(mode, palette)],
+      ['projects-heading', await renderSectionHeading('projects', 'ls ~/repos', mode, palette)],
       ['footer', await renderFooterCard(mode, palette)],
     ];
 
-    const projects = (config.projects || []).slice(0, 4);
+    const projects = config.projects || [];
     for (let i = 0; i < projects.length; i++) {
       outputs.push([`project-${i}`, await renderProjectCard(projects[i], i, mode, palette)]);
+    }
+
+    const freelance = config.freelance || [];
+    if (freelance.length > 0) {
+      outputs.push(['freelance-heading', await renderSectionHeading('freelance', 'ls ~/freelance', mode, palette)]);
+      for (let i = 0; i < freelance.length; i++) {
+        outputs.push([`freelance-${i}`, await renderProjectCard(freelance[i], i, mode, palette)]);
+      }
     }
 
     const links = (config.links || []).slice(0, 4);

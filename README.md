@@ -24,13 +24,27 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nijjukrr/-AI-Gym-Fitness-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-0-light.svg"><img alt="-AI-Gym-Fitness-Assistant — AI-powered gym and fitness assistant built with modern JavaScript." src="./profile/cards/project-0-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/nijjukrr/COURSERA-2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg"><img alt="COURSERA-2.0 — Online learning platform web interface inspired by Coursera." src="./profile/cards/project-1-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/nijjukrr/dept"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-0-light.svg"><img alt="dept — Department portal web application built with modern JavaScript." src="./profile/cards/project-0-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/nijjukrr/pseutient-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg"><img alt="pseutient-simulator — Interactive simulator experience crafted with TypeScript." src="./profile/cards/project-1-dark.svg" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/nijjukrr/HEALTH-SURVEY-SYSTEM"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg"><img alt="HEALTH-SURVEY-SYSTEM — TypeScript health survey application for collecting structured responses." src="./profile/cards/project-2-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/nijjukrr/number-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg"><img alt="number-prediction — Interactive number prediction web project with custom styling." src="./profile/cards/project-3-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/nijjukrr/frontend-leetcode"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg"><img alt="frontend-leetcode — Frontend coding practice and LeetCode problem solutions in JavaScript." src="./profile/cards/project-2-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/nijjukrr/COURSERA-2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg"><img alt="COURSERA-2.0 — Online learning platform web interface inspired by Coursera." src="./profile/cards/project-3-dark.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/nijjukrr?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg"><img alt="SIET Inceptron — Web platform built for SIET Inceptron campus event and community." src="./profile/cards/project-4-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/nijjukrr/Surplus-Food-Redistribution"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-5-light.svg"><img alt="Surplus-Food-Redistribution — Platform connecting surplus food donors with communities in need." src="./profile/cards/project-5-dark.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/freelance-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/freelance-heading-light.svg"><img alt="Freelance" src="./profile/cards/freelance-heading-dark.svg" width="100%"></picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/nijjukrr/MOBILE-WEBSITE"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/freelance-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/freelance-0-light.svg"><img alt="Tirupur Mobiles — Responsive mobile store website built for Tirupur Mobiles." src="./profile/cards/freelance-0-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/nijjukrr/BOOK-TRIP"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/freelance-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/freelance-1-light.svg"><img alt="BOOK-TRIP — Travel and trip booking web application developed with JavaScript." src="./profile/cards/freelance-1-dark.svg" width="49%"></picture></a>
 </p>
 
 <p align="center">
