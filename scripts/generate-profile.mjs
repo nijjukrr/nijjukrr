@@ -1,4 +1,4 @@
-const fs = require('fs');
+import fs from 'node:fs';
 
 const event = process.env.GITHUB_EVENT_NAME || 'schedule';
 const repo = process.env.GITHUB_REPOSITORY || 'nijjukrr/nijjukrr';
