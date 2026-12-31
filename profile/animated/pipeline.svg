@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="1100" height="320" role="img" aria-label="How my systems run: Understand, Build, Check, Verify, Ship">
+  <defs>
+    <pattern id="pipeGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.8" opacity="0.65"/>
+    </pattern>
+    <filter id="pGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .box-title {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 19px;
+        font-weight: 700;
+        fill: #f0f6fc;
+      }
+      .box-sub {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 10px;
+        fill: #8b949e;
+        letter-spacing: 1.5px;
+      }
+      .mid-title {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 16px;
+        font-weight: 700;
+        fill: #e6edf3;
+      }
+      .loop-label {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 10.5px;
+        fill: #8b949e;
+        letter-spacing: 1.6px;
+      }
+      .footer-label {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 11px;
+        fill: #6e7681;
+        letter-spacing: 2.2px;
+      }
+    </style>
+  </defs>
+
+  <rect width="1100" height="320" rx="10" fill="#0d1117"/>
+  <rect width="1100" height="320" rx="10" fill="url(#pipeGrid)"/>
+
+  <!-- Corner Brackets -->
+  <g stroke="#58a6ff" stroke-width="2" fill="none" opacity="0.72">
+    <path d="M 24 44 L 24 24 L 44 24"/>
+    <path d="M 1056 24 L 1076 24 L 1076 44"/>
+    <path d="M 24 276 L 24 296 L 44 296"/>
+    <path d="M 1056 296 L 1076 296 L 1076 276"/>
+  </g>
+
+  <!-- Perfectly centered pipeline group -->
+  <g transform="translate(46, 0)">
+  <!-- Main Connector Lines -->
+  <g stroke="#30363d" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+    <!-- Input -> Build -->
+    <line x1="176" y1="138" x2="226" y2="138"/>
+    <!-- Build -> 4 stacked checks -->
+    <path d="M 358 138 L 418 52"/>
+    <path d="M 358 138 L 418 110"/>
+    <path d="M 358 138 L 418 168"/>
+    <path d="M 358 138 L 418 226"/>
+    <!-- 4 stacked checks -> Verify -->
+    <path d="M 578 52 L 642 138"/>
+    <path d="M 578 110 L 642 138"/>
+    <path d="M 578 168 L 642 138"/>
+    <path d="M 578 226 L 642 138"/>
+    <!-- Verify -> Ship -->
+    <line x1="774" y1="138" x2="834" y2="138"/>
+  </g>
+
+  <!-- Feedback Repair Loop (Verify -> Build) -->
+  <path d="M 708 168 L 708 262 L 292 262 L 292 168" fill="none" stroke="#3fb950" stroke-width="1.2" stroke-dasharray="5 5" opacity="0.55"/>
+  <text x="500" y="255" text-anchor="middle" class="loop-label">BROKEN? &#8594; DEBUG &#8594; RE-RUN</text>
+
+  <!-- Animated Traveling Data Dots -->
+  <g filter="url(#pGlow)">
+    <circle r="3.4" fill="#3fb950">
+      <animateMotion dur="2s" repeatCount="indefinite" path="M176,138 L226,138"/>
+    </circle>
+    <circle r="3.4" fill="#3fb950">
+      <animateMotion dur="2.6s" begin="0.2s" repeatCount="indefinite" path="M358,138 L418,52 L578,52 L642,138"/>
+    </circle>
+    <circle r="3.4" fill="#58a6ff">
+      <animateMotion dur="2.6s" begin="0.85s" repeatCount="indefinite" path="M358,138 L418,110 L578,110 L642,138"/>
+    </circle>
+    <circle r="3.4" fill="#3fb950">
+      <animateMotion dur="2.6s" begin="1.5s" repeatCount="indefinite" path="M358,138 L418,168 L578,168 L642,138"/>
+    </circle>
+    <circle r="3.4" fill="#58a6ff">
+      <animateMotion dur="2.6s" begin="2.15s" repeatCount="indefinite" path="M358,138 L418,226 L578,226 L642,138"/>
+    </circle>
+    <circle r="3.4" fill="#3fb950">
+      <animateMotion dur="2s" begin="0.5s" repeatCount="indefinite" path="M774,138 L834,138"/>
+    </circle>
+    <circle r="3" fill="#3fb950" opacity="0.9">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M708,168 L708,262 L292,262 L292,168"/>
+      <animate attributeName="opacity" values="0.2;1;1;0.2" dur="5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Stage 1: Problem -->
+  <rect x="64" y="108" width="112" height="60" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="120" y="136" text-anchor="middle" class="box-title">Problem</text>
+  <text x="120" y="154" text-anchor="middle" class="box-sub">SCOPED</text>
+
+  <!-- Stage 2: Build (Highlighted Blue) -->
+  <rect x="226" y="108" width="132" height="60" rx="8" fill="#121d2b" stroke="#58a6ff" stroke-width="1.8"/>
+  <text x="292" y="136" text-anchor="middle" class="box-title">Build</text>
+  <text x="292" y="154" text-anchor="middle" class="box-sub">CODE + MODEL</text>
+
+  <!-- Parallel Stacked Middle Nodes -->
+  <rect x="418" y="32" width="160" height="40" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="498" y="57" text-anchor="middle" class="mid-title">Workflow</text>
+
+  <rect x="418" y="90" width="160" height="40" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="498" y="115" text-anchor="middle" class="mid-title">Retrieval / ML</text>
+
+  <rect x="418" y="148" width="160" height="40" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="498" y="173" text-anchor="middle" class="mid-title">API &amp; State</text>
+
+  <rect x="418" y="206" width="160" height="40" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="498" y="231" text-anchor="middle" class="mid-title">Clear Output</text>
+
+  <!-- Stage 4: Verify (Highlighted Blue) -->
+  <rect x="642" y="108" width="132" height="60" rx="8" fill="#121d2b" stroke="#58a6ff" stroke-width="1.8"/>
+  <text x="708" y="136" text-anchor="middle" class="box-title">Verify</text>
+  <text x="708" y="154" text-anchor="middle" class="box-sub">TEST &amp; CHECK</text>
+
+  <!-- Stage 5: Ship -->
+  <rect x="834" y="108" width="112" height="60" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="890" y="136" text-anchor="middle" class="box-title">Ship</text>
+  <text x="890" y="154" text-anchor="middle" class="box-sub">LIVE PRODUCT</text>
+
+  <!-- Bottom Flow Caption -->
+  <text x="504" y="294" text-anchor="middle" class="footer-label">UNDERSTAND &#183; BUILD &#183; CHECK &#183; VERIFY &#183; SHIP</text>
+  </g>
+</svg>

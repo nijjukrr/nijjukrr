@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 410" width="1100" height="410" role="img" aria-label="Capability hub: build then verify">
+  <defs>
+    <pattern id="hubGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.8" opacity="0.65"/>
+    </pattern>
+    <radialGradient id="hubHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#3fb950" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="nodeGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .hub-title {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 28px;
+        font-weight: 700;
+        fill: #f0f6fc;
+      }
+      .hub-sub {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 10.5px;
+        fill: #8b949e;
+        letter-spacing: 1.8px;
+      }
+      .node-title {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 21px;
+        font-weight: 700;
+        fill: #f0f6fc;
+      }
+      .node-sub {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 12px;
+        fill: #8b949e;
+      }
+      .ring-pulse {
+        transform-origin: 550px 205px;
+        animation: ringPulse 3.6s ease-in-out infinite;
+      }
+      @keyframes ringPulse {
+        0%, 100% { transform: scale(1); opacity: 0.45; }
+        50% { transform: scale(1.16); opacity: 0.9; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1100" height="410" rx="10" fill="#0d1117"/>
+  <rect width="1100" height="410" rx="10" fill="url(#hubGrid)"/>
+
+  <!-- Corner Brackets -->
+  <g stroke="#58a6ff" stroke-width="2" fill="none" opacity="0.72">
+    <path d="M 24 44 L 24 24 L 44 24"/>
+    <path d="M 1056 24 L 1076 24 L 1076 44"/>
+    <path d="M 24 366 L 24 386 L 44 386"/>
+    <path d="M 1056 386 L 1076 386 L 1076 366"/>
+  </g>
+
+  <!-- Soft Center Halo -->
+  <circle cx="550" cy="205" r="115" fill="url(#hubHalo)"/>
+
+  <!-- Dashed Spokes -->
+  <g stroke="#30363d" stroke-width="1.5" stroke-dasharray="5 5" fill="none">
+    <line id="s-top" x1="550" y1="150" x2="550" y2="86"/>
+    <line id="s-bot" x1="550" y1="260" x2="550" y2="324"/>
+    <line id="s-tl" x1="498" y1="190" x2="292" y2="132"/>
+    <line id="s-bl" x1="498" y1="220" x2="292" y2="278"/>
+    <line id="s-tr" x1="602" y1="190" x2="808" y2="132"/>
+    <line id="s-br" x1="602" y1="220" x2="808" y2="278"/>
+  </g>
+
+  <!-- Animated Traveling Energy Pulses -->
+  <g filter="url(#nodeGlow)">
+    <circle r="3.6" fill="#3fb950">
+      <animateMotion dur="2.6s" repeatCount="indefinite" path="M550,150 L550,86"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.6" fill="#58a6ff">
+      <animateMotion dur="3.1s" begin="0.4s" repeatCount="indefinite" path="M550,260 L550,324"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.1s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.6" fill="#3fb950">
+      <animateMotion dur="3.4s" begin="0.2s" repeatCount="indefinite" path="M498,190 L292,132"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.6" fill="#3fb950">
+      <animateMotion dur="3.2s" begin="1.1s" repeatCount="indefinite" path="M498,220 L292,278"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.2s" begin="1.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.6" fill="#58a6ff">
+      <animateMotion dur="3.3s" begin="0.7s" repeatCount="indefinite" path="M602,190 L808,132"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.3s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.6" fill="#3fb950">
+      <animateMotion dur="2.9s" begin="1.4s" repeatCount="indefinite" path="M602,220 L808,278"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.9s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Central Hub Circle -->
+  <circle cx="550" cy="205" r="56" fill="none" stroke="#58a6ff" stroke-width="1.2" class="ring-pulse"/>
+  <circle cx="550" cy="205" r="54" fill="#0f151d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="550" y="203" text-anchor="middle" class="hub-title">build</text>
+  <text x="550" y="224" text-anchor="middle" class="hub-sub">THEN VERIFY</text>
+
+  <!-- Node: Top (AI Applications) -->
+  <circle cx="550" cy="86" r="8" fill="#3fb950" filter="url(#nodeGlow)"/>
+  <text x="550" y="52" text-anchor="middle" class="node-title">AI Applications</text>
+  <text x="550" y="70" text-anchor="middle" class="node-sub">prediction &#183; retrieval &#183; agents</text>
+
+  <!-- Node: Bottom (Developer Tools) -->
+  <circle cx="550" cy="324" r="8" fill="#3fb950" filter="url(#nodeGlow)"/>
+  <text x="550" y="357" text-anchor="middle" class="node-title">Developer Tools</text>
+  <text x="550" y="375" text-anchor="middle" class="node-sub">APIs &#183; widgets &#183; workflows</text>
+
+  <!-- Node: Top-Left (Automation) -->
+  <circle cx="292" cy="132" r="8" fill="#3fb950" filter="url(#nodeGlow)"/>
+  <text x="272" y="129" text-anchor="end" class="node-title">Automation</text>
+  <text x="272" y="148" text-anchor="end" class="node-sub">GitHub Actions &#183; Python</text>
+
+  <!-- Node: Bottom-Left (Full-Stack) -->
+  <circle cx="292" cy="278" r="8" fill="#3fb950" filter="url(#nodeGlow)"/>
+  <text x="272" y="275" text-anchor="end" class="node-title">Full-Stack</text>
+  <text x="272" y="294" text-anchor="end" class="node-sub">React &#183; Node.js &#183; TypeScript</text>
+
+  <!-- Node: Top-Right (Computer Vision) -->
+  <circle cx="808" cy="132" r="8" fill="#3fb950" filter="url(#nodeGlow)"/>
+  <text x="828" y="129" text-anchor="start" class="node-title">Computer Vision</text>
+  <text x="828" y="148" text-anchor="start" class="node-sub">OpenCV &#183; OCR &#183; preprocessing</text>
+
+  <!-- Node: Bottom-Right (Data & Vector DB) -->
+  <circle cx="808" cy="278" r="8" fill="#3fb950" filter="url(#nodeGlow)"/>
+  <text x="828" y="275" text-anchor="start" class="node-title">Data &amp; Vector DB</text>
+  <text x="828" y="294" text-anchor="start" class="node-sub">FastAPI &#183; SQL &#183; embeddings</text>
+</svg>
