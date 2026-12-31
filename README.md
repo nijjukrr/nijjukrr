@@ -1,59 +1,52 @@
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg"><img alt="NISHANTH — Full Stack Developer · Software Engineer · Backend Dev" src="./profile/cards/header-dark.svg" width="100%"></picture>
-</p>
+<p align="center"><img src="./profile/hero.svg" alt="Nishanth KR — AI and Data Science student" width="100%"></p>
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg"><img alt="About me — git log graph" src="./profile/cards/about-dark.svg" width="100%"></picture>
-</p>
+<p align="center"><a href="https://github.com/nijjukrr">GitHub</a> · <a href="https://www.linkedin.com/in/nishanth-kr-6105a2380/">LinkedIn</a> · <a href="https://nishanth-k-portfolio.vercel.app">Portfolio</a> · <a href="mailto:nijjukrr@gmail.com">Email</a></p>
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg"><img alt="Tech stack tiles" src="./profile/cards/stack-dark.svg" width="100%"></picture>
-</p>
+AI & Data Science student in India, building software people can actually use — intelligent applications, full-stack products, developer tools, and automation. I prefer understanding a problem properly before reaching for a model or framework.
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img alt="GitHub stats" src="./profile/cards/stats-dark.svg" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img alt="Most used languages" src="./profile/cards/languages-dark.svg" width="49%"></picture>
-</p>
+---
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img alt="Contribution calendar and streak" src="./profile/cards/streak-dark.svg" width="100%"></picture>
-</p>
+## What I build
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/projects-heading-light.svg"><img alt="Projects" src="./profile/cards/projects-heading-dark.svg" width="100%"></picture>
-</p>
+**AI & data applications** — prediction, sentiment analysis, knowledge systems, and practical AI-powered tools.
 
-<p align="center">
-  <a href="https://github.com/nijjukrr/dept"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-0-light.svg"><img alt="dept — Department portal web application built with modern JavaScript." src="./profile/cards/project-0-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/nijjukrr/pseutient-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg"><img alt="pseutient-simulator — Interactive simulator experience crafted with TypeScript." src="./profile/cards/project-1-dark.svg" width="49%"></picture></a>
-</p>
+**Full-stack products** — responsive interfaces and backends using JavaScript, React, Node.js, APIs, and databases.
 
-<p align="center">
-  <a href="https://github.com/nijjukrr/frontend-leetcode"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg"><img alt="frontend-leetcode — Frontend coding practice and LeetCode problem solutions in JavaScript." src="./profile/cards/project-2-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/nijjukrr/COURSERA-2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg"><img alt="COURSERA-2.0 — Online learning platform web interface inspired by Coursera." src="./profile/cards/project-3-dark.svg" width="49%"></picture></a>
-</p>
+**Computer vision** — experiments with OpenCV, image processing, and systems that connect visual data with useful actions.
 
-<p align="center">
-  <a href="https://github.com/nijjukrr?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg"><img alt="SIET Inceptron — Web platform built for SIET Inceptron campus event and community." src="./profile/cards/project-4-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/nijjukrr/Surplus-Food-Redistribution"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-5-light.svg"><img alt="Surplus-Food-Redistribution — Platform connecting surplus food donors with communities in need." src="./profile/cards/project-5-dark.svg" width="49%"></picture></a>
-</p>
+**Automation** — workflows and developer tools that remove repetitive work and make projects easier to operate.
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/freelance-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/freelance-heading-light.svg"><img alt="Freelance" src="./profile/cards/freelance-heading-dark.svg" width="100%"></picture>
-</p>
+## Selected work
 
-<p align="center">
-  <a href="https://github.com/nijjukrr/MOBILE-WEBSITE"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/freelance-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/freelance-0-light.svg"><img alt="Tirupur Mobiles — Responsive mobile store website built for Tirupur Mobiles." src="./profile/cards/freelance-0-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/nijjukrr/BOOK-TRIP"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/freelance-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/freelance-1-light.svg"><img alt="BOOK-TRIP — Travel and trip booking web application developed with JavaScript." src="./profile/cards/freelance-1-dark.svg" width="49%"></picture></a>
-</p>
+Four projects, each proving something different.
 
-<p align="center">
-  <a href="https://github.com/nijjukrr"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-0-light.svg"><img alt="GitHub: @nijjukrr" src="./profile/cards/link-0-dark.svg" width="23%"></picture></a>
-  <a href="https://www.linkedin.com/in/nishanth-kr-6105a2380/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-1-light.svg"><img alt="LinkedIn: in/nishanth-kr" src="./profile/cards/link-1-dark.svg" width="23%"></picture></a>
-  <a href="mailto:nijjukrr@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-2-light.svg"><img alt="Email: nijjukrr@gmail.com" src="./profile/cards/link-2-dark.svg" width="23%"></picture></a>
-  <a href="https://nishanth-k-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-3-light.svg"><img alt="Portfolio: nishanth-k.vercel" src="./profile/cards/link-3-dark.svg" width="23%"></picture></a>
-</p>
+| Project | What it is |
+| --- | --- |
+| [NIJJU-S-VIEW](https://github.com/nijjukrr/NIJJU-S-VIEW) | Personal portfolio and profile experience. |
+| [HIREFLOW-AI](https://github.com/nijjukrr/HIREFLOW-AI) | AI-assisted hiring workflow project. |
+| [KNOWLEDGE-VECTOR-DB](https://github.com/nijjukrr/KNOWLEDGE-VECTOR-DB) | Knowledge and vector database experiment. |
+| [Surplus-Food-Redistribution](https://github.com/nijjukrr/Surplus-Food-Redistribution) | Platform connecting surplus food with communities in need. |
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg"><img alt="git push origin main — Everything up-to-date" src="./profile/cards/footer-dark.svg" width="100%"></picture>
-</p>
+The rest — experiments, tools, and one-offs — are on my [GitHub](https://github.com/nijjukrr?tab=repositories) and [portfolio](https://nishanth-k-portfolio.vercel.app).
+
+## What building these taught me
+
+**Start with the problem.** A good project begins with understanding what needs to change, not with choosing a fashionable technology.
+
+**Make the system explainable.** The best features are the ones another person can understand, test, and trust.
+
+**Ship small, then improve.** A working first version teaches more than an endlessly polished plan.
+
+**Good software is a loop.** Build, test, learn, and return to the part that matters.
+
+## How my systems run
+
+<p align="center"><img src="./profile/system.svg" alt="Understand, build, test, ship, and iterate system diagram" width="100%"></p>
+
+Ideas become useful when they can move through a clear process: understand the need, build the smallest reliable version, test it, ship it, and improve it from what happens in the real world.
+
+## Working with
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+
+Currently levelling up on system design, AI applications, and production-ready full-stack development.
