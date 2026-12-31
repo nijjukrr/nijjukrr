@@ -1,8 +1,10 @@
-<p align="center"><img src="./profile/hero.svg" alt="Nishanth KR — AI and Data Science student" width="100%"></p>
+<p align="center"><img src="./profile/generated/hero.svg" alt="Dynamic Nishanth KR profile card" width="100%"></p>
 
 <p align="center"><a href="https://github.com/nijjukrr">GitHub</a> · <a href="https://www.linkedin.com/in/nishanth-kr-6105a2380/">LinkedIn</a> · <a href="https://nishanth-k-portfolio.vercel.app">Portfolio</a> · <a href="mailto:nijjukrr@gmail.com">Email</a></p>
 
 AI & Data Science student in India, building software people can actually use — intelligent applications, full-stack products, developer tools, and automation. I prefer understanding a problem properly before reaching for a model or framework.
+
+> The hero card above is generated automatically from live GitHub data by GitHub Actions every day and whenever this repository changes.
 
 ---
 
