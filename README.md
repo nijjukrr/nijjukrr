@@ -1,4 +1,4 @@
-<p align="center"><img src="./profile/generated/hero.svg" alt="Dynamic Nishanth KR profile card" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/nijjukrr/nijjukrr/main/profile/generated/hero.svg" alt="Dynamic Nishanth KR profile card" width="100%"></p>
 
 <p align="center"><a href="https://github.com/nijjukrr">GitHub</a> · <a href="https://www.linkedin.com/in/nishanth-kr-6105a2380/">LinkedIn</a> · <a href="https://nishanth-k-portfolio.vercel.app">Portfolio</a> · <a href="mailto:nijjukrr@gmail.com">Email</a></p>
 
